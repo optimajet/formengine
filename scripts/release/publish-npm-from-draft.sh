@@ -60,6 +60,7 @@ if [ "${#archives[@]}" -eq 0 ]; then
 fi
 
 # OIDC may leave a version "staged" before npm view can see it; republish then hits E409.
+# A concurrent token publish (or view lag) can instead return E403 "previously published".
 is_already_on_npm() {
   local spec="$1"
   npm view "${spec}" version >/dev/null 2>&1
@@ -75,7 +76,9 @@ publish_or_skip() {
     rm -f "${log}"
     return 0
   fi
-  if grep -qE 'npm error code E409|Cannot publish over previously staged version|cannot publish over existing version' "${log}"; then
+  # Keep in sync with deploy.ts npmPublishAlreadyDone.
+  if is_already_on_npm "${name_version}" \
+    || grep -qiE 'npm error code E409|Cannot publish over previously staged version|cannot publish over existing version|cannot publish over the previously published versions|EPUBLISHCONFLICT|403 Forbidden.*publish' "${log}"; then
     echo "Already staged/published ${name_version} — skipping"
     rm -f "${log}"
     return 0

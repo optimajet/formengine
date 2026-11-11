@@ -1,7 +1,7 @@
 {
   "name": "@react-form-builder/components-mantine",
   "description": "OptimaJet Form Builder Components - Mantine",
-  "version": "11.1.0",
+  "version": "12.0.0",
   "license": "MIT",
   "private": false,
   "author": "Optimajet",
@@ -220,8 +220,9 @@
     "@mantine/core": "^8.3.9",
     "@mantine/dates": "^8.3.9",
     "@mantine/dropzone": "^8.3.9",
+    "@mantine/hooks": "^8.3.9",
     "@mantine/tiptap": "^8.3.9",
-    "@react-form-builder/core": "11.1.0",
+    "@react-form-builder/core": "12.0.0",
     "@tiptap/extension-highlight": "^3.13.0",
     "@tiptap/extension-placeholder": "^3.13.0",
     "@tiptap/extension-subscript": "^3.13.0",
@@ -244,7 +245,6 @@
   ],
   "devDependencies": {
     "@react-form-builder/cli-lib": "*",
-    "rollup-plugin-exclude-dependencies-from-bundle": "^1.1.24",
-    "vite-plugin-dts": "^4.5.4"
+    "rollup-plugin-exclude-dependencies-from-bundle": "^1.1.24"
   }
 }

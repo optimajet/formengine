@@ -34,7 +34,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v6
         with:
-          node-version: '24'
+          node-version: '26'
           # Do not set registry-url / NODE_AUTH_TOKEN — that disables OIDC trusted publishing.
 
       - name: Ensure npm supports trusted publishing

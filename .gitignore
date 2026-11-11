@@ -3,6 +3,7 @@ scripts/.examples-local-packs/
 build/
 dist/
 coverage/
+.vitest/
 .swc/
 node_modules/
 .idea/
@@ -18,6 +19,7 @@ Desktop.ini
 # Test reports
 tests/e2e/playwright-report
 **/reports/
+**/test-results/
 
 !documentation/website/packages/*.tgz
 .env

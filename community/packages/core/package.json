@@ -1,7 +1,7 @@
 {
   "name": "@react-form-builder/core",
   "description": "React JSON Schema Form Builder to create complex, validated, reusable forms with no deep React knowledge required",
-  "version": "11.1.0",
+  "version": "12.0.0",
   "license": "MIT",
   "private": false,
   "author": "Optimajet",
@@ -60,18 +60,18 @@
   },
   "dependencies": {
     "@fluent/bundle": "^0.19.1",
-    "zod": "^4.6.5"
+    "zod": "^4.6.6"
   },
   "peerDependencies": {
     "clsx": "^2.1.1",
-    "mobx": "^6.13.5",
-    "mobx-react": "^9.2.0",
-    "react": ">=17.0.2 || ^18 || ^19"
+    "mobx": "^7.1.0",
+    "mobx-react": "^10.0.2",
+    "react": "^18 || ^19"
   },
   "devDependencies": {
     "@react-form-builder/cli-lib": "*",
     "ts-json-schema-generator": "^2.9.0",
-    "vite-node": "^5.2.0"
+    "vite-node": "^6.0.0"
   },
   "browserslist": {
     "production": [

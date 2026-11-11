@@ -1,4 +1,4 @@
-import {makeObservable, observable} from 'mobx'
+import {makeObservable, observableDeep, observableRef} from 'mobx'
 import type {ComponentType} from 'react'
 import type {IView} from '../features/define/utils/IView'
 import type {ActionValues} from '../features/event/ActionValues'
@@ -71,8 +71,8 @@ export class FormViewerPropsStore {
   initialState: Record<string, unknown> = {}
 
   /**
-   * The arbitrary user context passed via props.
-   * This value is not observable and is intended to be non-reactive.
+   * User context from FormViewer props.
+   * Stored by reference (`observableRef`); nested fields are not made observable by FormEngine.
    */
   userContext?: unknown
 
@@ -93,21 +93,21 @@ export class FormViewerPropsStore {
     makeObservable(
       this,
       {
-        view: observable.ref,
-        initialData: observable.deep,
-        initialState: observable.deep,
-        userContext: observable.deep,
-        validators: observable.ref,
-        formValidators: observable.ref,
-        localizer: observable.ref,
-        actions: observable.ref,
-        propsLanguage: observable.ref,
-        errorWrapper: observable.ref,
-        disabled: observable.ref,
-        readOnly: observable.ref,
-        showAllValidationErrors: observable.ref,
-        context: observable.ref,
-        localizationEngine: observable.ref,
+        view: observableRef,
+        initialData: observableDeep,
+        initialState: observableDeep,
+        userContext: observableRef,
+        validators: observableRef,
+        formValidators: observableRef,
+        localizer: observableRef,
+        actions: observableRef,
+        propsLanguage: observableRef,
+        errorWrapper: observableRef,
+        disabled: observableRef,
+        readOnly: observableRef,
+        showAllValidationErrors: observableRef,
+        context: observableRef,
+        localizationEngine: observableRef,
       },
       {name: nameObservable(`FormViewerPropsStore`)}
     )

@@ -1,7 +1,7 @@
 {
   "name": "@react-form-builder/components-uploader",
   "description": "OptimaJet Form Builder Components - Uploader",
-  "version": "11.1.0",
+  "version": "12.0.0",
   "license": "MIT",
   "private": false,
   "author": "Optimajet",
@@ -32,11 +32,11 @@
   },
   "dependencies": {
     "clsx": "^2.1.1",
-    "react-dropzone": "^14.3.8"
+    "react-dropzone": "^20.2.0"
   },
   "peerDependencies": {
-    "@react-form-builder/core": "11.1.0",
-    "react": ">=17.0.2 || ^18 || ^19"
+    "@react-form-builder/core": "12.0.0",
+    "react": "^18 || ^19"
   },
   "peerDependenciesMeta": {
     "@react-form-builder/core": {
@@ -45,8 +45,8 @@
   },
   "devDependencies": {
     "@react-form-builder/cli-lib": "*",
-    "@react-form-builder/json-schema-generator": "^11.1.0",
-    "vite-node": "^5.2.0"
+    "@react-form-builder/json-schema-generator": "^12.0.0",
+    "vite-node": "^6.0.0"
   },
   "files": [
     "dist",
