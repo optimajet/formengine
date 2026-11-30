@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **FormEngine has moved!**
+>
+> Follow the project, find the latest releases, and open issues at
+> [**OptimaJetLLC/formengine →**](https://github.com/OptimaJetLLC/formengine).
+
 [![FormEngine](https://formengine.io/repository-images/hero-1.jpg)](https://formengine.io/documentation/?utm_source=github&utm_medium=banner-top&utm_campaign=readme#quick-start)
 <!-- ==================== FORMENGINE CORE BADGES ==================== -->
 [![License MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge&logo=github&logoColor=white&color=4286F4)](https://github.com/optimajet/formengine/blob/master/LICENSE)
